@@ -25,7 +25,7 @@
   * Route: `/#/users/:userId`
   * State: `photos`, `users`
   * Components:
-    *`PhotoIndexItem`
+    * `PhotoIndexItem`
       * State: `photos[:id]`, `users[:id]`, `ui`
 * `PhotoShowContainer` + `PhotoShow`
 
