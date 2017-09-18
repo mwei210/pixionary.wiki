@@ -1,6 +1,6 @@
 # React Component Hierarchy
 ## Functional Component Hierarchy
-* >App
+* `App`
   * NavBar
     * MainPage
     * Footer
