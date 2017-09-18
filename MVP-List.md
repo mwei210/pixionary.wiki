@@ -9,7 +9,7 @@ Pixionary, a 500px clone, is a photography-based online community which allows u
 ### 3. Hosting on Heroku
 
 ### 4. Post Pictures
-* Users can upload (create) and delete photos
+* Users can upload photos and display them to their profile
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
