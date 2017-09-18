@@ -10,3 +10,35 @@
   * Components:
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
+**Note:** All other components are rendered inside of `MainPage`
+## Photos
+* `PhotoIndexContainer` + `PhotoIndex`
+  * Route: `/#/profile`
+  * State: `photos`, `users`
+  * Components:
+    * `PhotoIndexItem`
+      * State: `photos[:id]`, `users[:id]`, `ui`
+* `ProfileContainer` + `PhotoIndex`
+  * Route: `/#/users/:userId`
+  * State: `photos`, `users`
+  * Components:
+    *`PhotoIndexItem`
+      * State: `photos[:id]`, `users[:id]`, `ui`
+* `PhotoShowContainer` + `PhotoShow`
+  * Route: `/#/photos/:photoId`
+  * State: `photos[:id]`, `users[:id]`, `ui`
+* `PhotoFormContainer` + `PhotoForm`
+  * Route: `/#/photos/new`
+  * State: `errors.photoForm`
+## Session
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` and `/#/signup`
+  * State: `errors.login`
+
+## Feed
+* `FeedIndexContainer` + `FeedIndex`
+  * Route: `/#/`
+  * State: `photos`, users`
+  * Components:
+    * `FeedIndexItem`
+    * State: `photos[:id]`, `users[:id]`
