@@ -1,6 +1,6 @@
 Welcome to the pixionary wiki!
 
-#Pixionary Proposal
+# Pixionary Proposal
 
 [Pixionary Heroku]() (this link doesn't work yet)
 
