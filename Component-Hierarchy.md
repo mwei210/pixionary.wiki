@@ -5,3 +5,8 @@
     * `NavBar`
     * `MainPage`
     * `Footer`
+## NavBar
+* `NavBar`
+  * Components:
+    * `SessionButtonsContainer` + `SessionButtons`
+      * State: `session`
