@@ -13,14 +13,14 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 ## Photos
-* `PhotoIndexContainer` + `PhotoIndex`
+* 'ProfileContainer' + `PhotoIndexContainer` + `PhotoIndex`
 
   * Route: `/#/profile`
   * State: `photos`, `users`
   * Components:
     * `PhotoIndexItem`
       * State: `photos[:id]`, `users[:id]`, `ui`
-* `ProfileContainer` + `PhotoIndexContainer`
+* `UserShowContainer` + `PhotoIndexContainer` + `PhotoIndex`
 
   * Route: `/#/users/:userId`
   * State: `photos`, `users`
