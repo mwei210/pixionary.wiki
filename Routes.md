@@ -21,6 +21,7 @@
 * `/login`
 * `/signup`
 * `/feed` - photo feed, homepage
-* `/users/:userId` - user profile
+* `/profile` - current user's profile
+* `/users/:userId` - other user's profile
 * `/photos/new` - upload a photo
 * `/photos/:photoId` - photo show
