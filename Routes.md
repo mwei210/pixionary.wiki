@@ -5,6 +5,7 @@
 * `GET /api/users` - returns relevant users
 
 ### `photos`
+* `GET /api/:user_id/photos` - returns photos from a specific user
 * `GET /api/photos` - returns relevant photos
 * `GET /api/photos/:id` - returns photo
 * `POST /api/photos` - uploads photo
