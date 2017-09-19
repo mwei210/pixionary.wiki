@@ -20,7 +20,7 @@
   * Components:
     * `PhotoIndexItem`
       * State: `photos[:id]`, `users[:id]`, `ui`
-* `ProfileContainer` + `PhotoIndex`
+* `ProfileContainer` + `PhotoIndexContainer`
 
   * Route: `/#/users/:userId`
   * State: `photos`, `users`
