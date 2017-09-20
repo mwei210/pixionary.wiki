@@ -7,6 +7,7 @@ column name | data type | details
 `username` | string | not null, indexed, unique
 `email` | string | not null, indexed, unique
 `session_token` | string | not null, unique
+`name` | string | not null
 `password_digest` | string | not null
 `profile_photo_url` | text | 
 `bio` | text |
