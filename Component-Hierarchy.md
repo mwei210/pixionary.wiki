@@ -13,7 +13,7 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 ## Photos
-* 'ProfileContainer' + `PhotoIndexContainer` + `PhotoIndex`
+* `ProfileContainer` + `PhotoIndexContainer` + `PhotoIndex`
 
   * Route: `/#/profile`
   * State: `photos`, `users`
