@@ -60,14 +60,14 @@
   ui: {
     loading: true/false
   },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    photoForm: ["Cannot submit blank photo"]
+  },
   session: {
     currentUser: {
       id: 4,
       username: "Guy Incognito",
-    }
-    errors: {
-      login: ["Incorrect username/password combination"],
-      photoForm: ["Cannot submit blank photo"]
     }
   }
 }
