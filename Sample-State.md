@@ -30,30 +30,13 @@
     users: {
       4: {
         id: 4,
-        username: "Guy Incognito",
+        username: "coolguy210",
+        name: "Guy Incognito",
         bio: "I may be mysterious, but damn do I take good photos.",
         profile_photo_url: "https://i.ytimg.com/vi/aI4Bk4Dv2m0/hqdefault.jpg"
         followers: [11],
         following: [11, 16],
         photos: [1]
-      }
-      11: {
-        id: 11,
-        username: "Jane Doe",
-        bio: "Just trying to get on with getting on.",
-        profile_photo_url: "https://i.ytimg.com/vi/SfR8svPqUi4/maxresdefault.jpg"
-        followers: [4, 16],
-        following: [4],
-        photos: [2, 3]
-      }
-      16: {
-        id: 16,
-        username: "John Doe",
-        bio: "Living and loving life.",
-        profile_photo_url: "https://i.ytimg.com/vi/pjAF3BWSan0/maxresdefault.jpg"
-        followers: [],
-        following: [11],
-        photos: []
       }
     }
   },
