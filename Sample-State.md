@@ -50,7 +50,7 @@
   session: {
     currentUser: {
       id: 4,
-      username: "Guy Incognito",
+      username: "coolguy210",
     }
   }
 }
