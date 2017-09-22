@@ -24,7 +24,7 @@
         description: "Don't lose your footing.",
         url: "https://cdn.pixabay.com/photo/2015/06/08/15/29/mountain-climbing-802099_960_720.jpg",
         author_id: 16,
-        author: "Jane Doe Doe"
+        author: "Jane Doe"
       }
     },
     users: {
