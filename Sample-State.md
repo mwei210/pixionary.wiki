@@ -8,7 +8,6 @@
         description: "Look at these cherries!",
         url: "https://cdn.pixabay.com/photo/2016/07/22/02/58/cherry-1534063_960_720.jpg",
         author_id: 4,
-        author: "Guy Incognito"
       },
       2: {
         id: 2,
@@ -16,7 +15,6 @@
         description: "This road seems to go on and on...",
         url: "https://cdn.pixabay.com/photo/2013/11/28/10/36/road-220058_960_720.jpg",
         author_id: 16,
-        author: "Jane Doe"
       },
       3: {
         id: 3,
@@ -24,7 +22,6 @@
         description: "Don't lose your footing.",
         url: "https://cdn.pixabay.com/photo/2015/06/08/15/29/mountain-climbing-802099_960_720.jpg",
         author_id: 16,
-        author: "Jane Doe"
       }
     },
     users: {
