@@ -33,7 +33,7 @@
   * State: `photos[:id]`, `users[:id]`, `ui`
 * `PhotoFormContainer` + `PhotoForm`
 
-  * Route: `/#/photos/new`
+  * Route: `/#/photos/create`
   * State: `errors.photoForm`
 ## Session
 * `SessionFormContainer` + `SessionForm`
