@@ -2,7 +2,7 @@ Welcome to the pixionary wiki!
 
 # Pixionary Proposal
 
-[Pixionary Heroku]() (this link doesn't work yet)
+[Pixionary Heroku](https://pixionary.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
